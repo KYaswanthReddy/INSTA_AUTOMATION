@@ -562,7 +562,88 @@
     </section>
   </main>
 
-  <!-- Footer Placeholder -->
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/favicon.svg" alt="" width="30" height="30" />
+          <span>INSTA_<span class="text-gradient">AUTOMATION</span></span>
+        </a>
+        <p>
+          Safe, intelligent Instagram DM &amp; engagement workflows built for modern creators and
+          growth teams.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Product</h3>
+        <a href="#features">Features</a>
+        <a href="#simulator">Live Simulator</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Resources</h3>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/KYaswanthReddy/INSTA_AUTOMATION" target="_blank" rel="noreferrer">
+          GitHub Repository
+        </a>
+        <a href="LICENSE">MIT License</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 INSTA_AUTOMATION &bull; Built by K Yaswanth Reddy</span>
+      <span class="mono">v1.0.0</span>
+    </div>
+  </footer>
+
+  <div
+    class="modal-backdrop"
+    id="early-access-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-panel">
+      <button class="btn-icon modal-close" id="modal-close" type="button" aria-label="Close modal">
+        &times;
+      </button>
+      <span class="eyebrow">Instant Access</span>
+      <h2 class="modal-title" id="modal-title">Start Automating Instagram</h2>
+      <p class="modal-subtitle">
+        Reserve your workspace and receive your onboarding setup link immediately.
+      </p>
+
+      <form class="modal-form" id="waitlist-form" novalidate>
+        <div class="field-group">
+          <label for="waitlist-handle">Instagram Handle</label>
+          <input id="waitlist-handle" name="handle" type="text" placeholder="@yourhandle" required />
+        </div>
+        <div class="field-group">
+          <label for="waitlist-email">Work or Creator Email</label>
+          <input id="waitlist-email" name="email" type="email" placeholder="you@domain.com" required />
+        </div>
+        <div class="field-group">
+          <label for="waitlist-plan">Selected Plan</label>
+          <select id="waitlist-plan" name="plan">
+            <option value="Starter">Starter ($0/mo)</option>
+            <option value="Creator Pro" selected>Creator Pro ($29/mo)</option>
+            <option value="Agency">Agency ($79/mo)</option>
+          </select>
+        </div>
+        <p class="form-error" id="waitlist-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-lg" type="submit">Request Workspace Link</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="app-toast" role="status" aria-live="polite">
+    <span aria-hidden="true">&#10003;</span>
+    <span id="toast-message">Workspace invite queued!</span>
+  </div>
 
   <script type="module" src="scripts/main.js"></script>
 </body>
