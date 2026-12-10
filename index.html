@@ -253,6 +253,95 @@
       </div>
     </section>
 
+    <section class="section simulator-section" id="simulator">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="eyebrow">Interactive Preview</span>
+          <h2 class="section-title">
+            Test a Live <span class="text-gradient">Comment-to-DM</span> Flow
+          </h2>
+          <p class="section-subtitle">
+            Pick a trigger keyword, customize your automated DM reply, and fire a simulated
+            comment to watch the workflow execute in real time.
+          </p>
+        </header>
+
+        <div class="simulator-grid" data-reveal>
+          <form class="card simulator-controls" id="simulator-form">
+            <div class="field-group">
+              <label for="sim-keyword">Trigger Keyword</label>
+              <div class="preset-chips" role="group" aria-label="Keyword presets">
+                <button class="chip is-selected" type="button" data-keyword="GUIDE">GUIDE</button>
+                <button class="chip" type="button" data-keyword="TEMPLATE">TEMPLATE</button>
+                <button class="chip" type="button" data-keyword="DISCOUNT">DISCOUNT</button>
+              </div>
+              <input
+                id="sim-keyword"
+                type="text"
+                value="GUIDE"
+                maxlength="24"
+                placeholder="e.g. GUIDE"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="sim-dm-text">Automated DM Message</label>
+              <textarea id="sim-dm-text" rows="3" maxlength="220">Hey! Here is the free Instagram Growth Playbook link you asked for: insta-auto.app/guide</textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="sim-comment-input">Simulate Follower Comment</label>
+              <div class="comment-input-row">
+                <input
+                  id="sim-comment-input"
+                  type="text"
+                  value="Send me the GUIDE please!"
+                  maxlength="120"
+                  placeholder="Type a test comment..."
+                />
+                <button class="btn btn-primary" type="submit">Run Flow</button>
+              </div>
+            </div>
+
+            <div class="sim-log mono" id="sim-log" aria-live="polite">
+              <span>[ready] Listening for keyword "GUIDE" on Reel #104...</span>
+            </div>
+          </form>
+
+          <div class="card simulator-preview">
+            <div class="phone-frame">
+              <div class="phone-header">
+                <div class="avatar-ring" aria-hidden="true">IA</div>
+                <div>
+                  <strong>@insta_automation</strong>
+                  <span>Creator Reel &bull; Live</span>
+                </div>
+              </div>
+
+              <div class="phone-comments" id="sim-comments-feed">
+                <div class="comment-bubble">
+                  <strong>@maya.creates</strong>
+                  <span>Drop "GUIDE" below and I'll DM you the setup!</span>
+                </div>
+              </div>
+
+              <div class="phone-dm-drawer" id="sim-dm-drawer">
+                <div class="dm-drawer-head">
+                  <span>Direct Message Inbox</span>
+                  <span class="dm-badge" id="sim-dm-badge">Idle</span>
+                </div>
+                <div class="dm-messages" id="sim-dm-messages">
+                  <p class="dm-placeholder">
+                    Submit a test comment containing the trigger keyword to preview the instant DM.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- More Sections -->
   </main>
 
