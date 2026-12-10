@@ -1,0 +1,650 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="dark">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta
+    name="description"
+    content="INSTA_AUTOMATION — Automate Instagram Comment-to-DM funnels, smart Reel scheduling, and creator growth workflows with official API safety."
+  />
+  <meta name="theme-color" content="#07090f" />
+  <meta property="og:title" content="INSTA_AUTOMATION — Smart Instagram Growth & DM Workflows" />
+  <meta
+    property="og:description"
+    content="Turn every comment, story reply, and Reel view into an automated conversation that converts."
+  />
+  <meta property="og:type" content="website" />
+  <title>INSTA_AUTOMATION — Instagram Workflow &amp; DM Automation</title>
+  <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="styles/tokens.css" />
+  <link rel="stylesheet" href="styles/base.css" />
+  <link rel="stylesheet" href="styles/components.css" />
+  <link rel="stylesheet" href="styles/sections.css" />
+  <link rel="stylesheet" href="styles/animations.css" />
+</head>
+<body>
+  <a class="sr-only" href="#main-content">Skip to main content</a>
+
+  <header class="site-header" id="site-header">
+    <div class="container nav-inner">
+      <a class="brand" href="#top" aria-label="INSTA_AUTOMATION Home">
+        <img src="assets/favicon.svg" alt="" width="34" height="34" />
+        <span>INSTA_<span class="text-gradient">AUTOMATION</span></span>
+      </a>
+
+      <nav class="nav-links" aria-label="Primary Navigation">
+        <a href="#features">Features</a>
+        <a href="#simulator">Live Demo</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+        <a href="#faq">FAQ</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button
+          class="btn-icon"
+          id="theme-toggle"
+          type="button"
+          aria-label="Toggle color theme"
+          title="Switch theme"
+        >
+          <span aria-hidden="true" data-theme-icon>☀</span>
+        </button>
+        <button class="btn btn-primary nav-cta" type="button" data-open-modal>
+          Start Free
+        </button>
+        <button
+          class="btn-icon mobile-menu-btn"
+          id="mobile-menu-toggle"
+          type="button"
+          aria-label="Open navigation menu"
+          aria-expanded="false"
+          aria-controls="mobile-drawer"
+        >
+          <span aria-hidden="true">☰</span>
+        </button>
+      </div>
+    </div>
+
+    <div class="mobile-drawer" id="mobile-drawer" hidden>
+      <a href="#features">Features</a>
+      <a href="#simulator">Live Demo</a>
+      <a href="#how-it-works">How It Works</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#faq">FAQ</a>
+      <button class="btn btn-primary" type="button" data-open-modal>
+        Start Free Automation
+      </button>
+    </div>
+  </header>
+
+  <main id="main-content">
+    <section class="hero" id="top">
+      <div class="hero-bg" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy" data-reveal>
+          <span class="eyebrow">
+            <span class="eyebrow-dot" aria-hidden="true"></span>
+            Meta Graph API Ready &bull; Zero Password Risk
+          </span>
+          <h1 class="hero-title">
+            Turn Every Instagram Comment Into an
+            <span class="text-gradient">Automated Conversation</span>
+          </h1>
+          <p class="hero-description">
+            INSTA_AUTOMATION listens to your Reels, Posts, and Story replies 24/7 — instantly
+            delivering tailored DMs, lead magnets, and checkout links while keeping your creator
+            account rate-limit safe.
+          </p>
+          <div class="hero-actions">
+            <button class="btn btn-primary btn-lg" type="button" data-open-modal>
+              Launch Your First Flow
+            </button>
+            <a class="btn btn-secondary btn-lg" href="#simulator">
+              Try Live Simulator &rarr;
+            </a>
+          </div>
+          <div class="hero-trust">
+            <span>&#10003; 60-second setup</span>
+            <span>&#10003; Official OAuth connection</span>
+            <span>&#10003; Built-in smart cooldowns</span>
+          </div>
+        </div>
+
+        <div class="hero-visual" data-reveal>
+          <div class="hero-dashboard card">
+            <div class="dash-topbar">
+              <div class="dash-dots" aria-hidden="true">
+                <span></span><span></span><span></span>
+              </div>
+              <span class="mono dash-title">workflow-engine.live</span>
+              <span class="dash-status">Running</span>
+            </div>
+
+            <div class="dash-pipeline">
+              <div class="dash-node">
+                <span class="node-tag">Trigger</span>
+                <strong>Comment contains "GUIDE"</strong>
+                <p>Reel: "How I grew 50k followers organically"</p>
+              </div>
+              <div class="dash-connector" aria-hidden="true"></div>
+              <div class="dash-node">
+                <span class="node-tag node-tag--violet">Condition</span>
+                <strong>Follower Check + 4s Human Delay</strong>
+                <p>Smart anti-spam guard &bull; 99.8% delivery</p>
+              </div>
+              <div class="dash-connector" aria-hidden="true"></div>
+              <div class="dash-node is-active">
+                <span class="node-tag node-tag--emerald">Action</span>
+                <strong>Send DM + Public Reply</strong>
+                <p>"Sent! Check your inbox for the Notion template"</p>
+              </div>
+            </div>
+
+            <div class="dash-footer">
+              <div>
+                <span class="dash-kpi-label">DMs Delivered Today</span>
+                <strong class="dash-kpi-value">1,482</strong>
+              </div>
+              <div>
+                <span class="dash-kpi-label">Click-Through Rate</span>
+                <strong class="dash-kpi-value text-gradient">41.6%</strong>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+    <section class="metrics-strip" aria-label="Automation performance metrics">
+      <div class="container metrics-grid">
+        <div class="metric-item" data-reveal>
+          <strong class="metric-value" data-counter="2400000" data-suffix="+">0</strong>
+          <span class="metric-label">Automated DMs Sent Safely</span>
+        </div>
+        <div class="metric-item" data-reveal>
+          <strong class="metric-value" data-counter="14" data-suffix="k+">0</strong>
+          <span class="metric-label">Creators &amp; Brands Active</span>
+        </div>
+        <div class="metric-item" data-reveal>
+          <strong class="metric-value" data-counter="99" data-suffix=".9%">0</strong>
+          <span class="metric-label">API Delivery Uptime</span>
+        </div>
+        <div class="metric-item" data-reveal>
+          <strong class="metric-value" data-counter="3" data-suffix=".8x">0</strong>
+          <span class="metric-label">Average Link Click Lift</span>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="features">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="eyebrow">Core Capabilities</span>
+          <h2 class="section-title">
+            Built for High-Intent <span class="text-gradient">Instagram Growth</span>
+          </h2>
+          <p class="section-subtitle">
+            Everything you need to capture leads, answer FAQs, and scale engagement without
+            manual copy-pasting.
+          </p>
+        </header>
+
+        <div class="features-grid">
+          <article class="card feature-card" data-reveal>
+            <div class="feature-icon" aria-hidden="true">&#9889;</div>
+            <h3>Comment-to-DM Triggers</h3>
+            <p>
+              Automatically message anyone who comments your chosen keyword on Reels, carousel
+              posts, or Instagram Lives with instant links and follow-ups.
+            </p>
+          </article>
+
+          <article class="card feature-card" data-reveal>
+            <div class="feature-icon" aria-hidden="true">&#128172;</div>
+            <h3>Story Mention &amp; Reply Flows</h3>
+            <p>
+              Thank followers who tag your handle in Stories, deliver VIP coupon codes, and route
+              questions straight into personalized DM sequences.
+            </p>
+          </article>
+
+          <article class="card feature-card" data-reveal>
+            <div class="feature-icon" aria-hidden="true">&#128737;</div>
+            <h3>Rate-Limit Guardrails</h3>
+            <p>
+              Randomized human-like pacing, queue throttling, and official Meta Graph compliance
+              protect your account reputation at scale.
+            </p>
+          </article>
+
+          <article class="card feature-card" data-reveal>
+            <div class="feature-icon" aria-hidden="true">&#128197;</div>
+            <h3>Smart Reel Scheduling</h3>
+            <p>
+              Auto-publish Reels when your audience is most active and attach pre-configured DM
+              triggers before the post goes live.
+            </p>
+          </article>
+
+          <article class="card feature-card" data-reveal>
+            <div class="feature-icon" aria-hidden="true">&#128200;</div>
+            <h3>Conversion Analytics</h3>
+            <p>
+              Track trigger volume, DM open rates, button taps, and attributed link clicks per
+              Reel in real time.
+            </p>
+          </article>
+
+          <article class="card feature-card" data-reveal>
+            <div class="feature-icon" aria-hidden="true">&#129302;</div>
+            <h3>AI Intent Fallback</h3>
+            <p>
+              When a follower asks something unexpected, smart intent matching keeps the
+              conversation natural and routes warm leads to your inbox.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section simulator-section" id="simulator">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="eyebrow">Interactive Preview</span>
+          <h2 class="section-title">
+            Test a Live <span class="text-gradient">Comment-to-DM</span> Flow
+          </h2>
+          <p class="section-subtitle">
+            Pick a trigger keyword, customize your automated DM reply, and fire a simulated
+            comment to watch the workflow execute in real time.
+          </p>
+        </header>
+
+        <div class="simulator-grid" data-reveal>
+          <form class="card simulator-controls" id="simulator-form">
+            <div class="field-group">
+              <label for="sim-keyword">Trigger Keyword</label>
+              <div class="preset-chips" role="group" aria-label="Keyword presets">
+                <button class="chip is-selected" type="button" data-keyword="GUIDE">GUIDE</button>
+                <button class="chip" type="button" data-keyword="TEMPLATE">TEMPLATE</button>
+                <button class="chip" type="button" data-keyword="DISCOUNT">DISCOUNT</button>
+              </div>
+              <input
+                id="sim-keyword"
+                type="text"
+                value="GUIDE"
+                maxlength="24"
+                placeholder="e.g. GUIDE"
+              />
+            </div>
+
+            <div class="field-group">
+              <label for="sim-dm-text">Automated DM Message</label>
+              <textarea id="sim-dm-text" rows="3" maxlength="220">Hey! Here is the free Instagram Growth Playbook link you asked for: insta-auto.app/guide</textarea>
+            </div>
+
+            <div class="field-group">
+              <label for="sim-comment-input">Simulate Follower Comment</label>
+              <div class="comment-input-row">
+                <input
+                  id="sim-comment-input"
+                  type="text"
+                  value="Send me the GUIDE please!"
+                  maxlength="120"
+                  placeholder="Type a test comment..."
+                />
+                <button class="btn btn-primary" type="submit">Run Flow</button>
+              </div>
+            </div>
+
+            <div class="sim-log mono" id="sim-log" aria-live="polite">
+              <span>[ready] Listening for keyword "GUIDE" on Reel #104...</span>
+            </div>
+          </form>
+
+          <div class="card simulator-preview">
+            <div class="phone-frame">
+              <div class="phone-header">
+                <div class="avatar-ring" aria-hidden="true">IA</div>
+                <div>
+                  <strong>@insta_automation</strong>
+                  <span>Creator Reel &bull; Live</span>
+                </div>
+              </div>
+
+              <div class="phone-comments" id="sim-comments-feed">
+                <div class="comment-bubble">
+                  <strong>@maya.creates</strong>
+                  <span>Drop "GUIDE" below and I'll DM you the setup!</span>
+                </div>
+              </div>
+
+              <div class="phone-dm-drawer" id="sim-dm-drawer">
+                <div class="dm-drawer-head">
+                  <span>Direct Message Inbox</span>
+                  <span class="dm-badge" id="sim-dm-badge">Idle</span>
+                </div>
+                <div class="dm-messages" id="sim-dm-messages">
+                  <p class="dm-placeholder">
+                    Submit a test comment containing the trigger keyword to preview the instant DM.
+                  </p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="how-it-works">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="eyebrow">Simple Setup</span>
+          <h2 class="section-title">
+            Go Live in <span class="text-gradient">Three Fast Steps</span>
+          </h2>
+          <p class="section-subtitle">
+            No fragile browser scripts or sketchy extensions — connect cleanly and launch your
+            first workflow in under two minutes.
+          </p>
+        </header>
+
+        <div class="steps-grid">
+          <article class="card step-card" data-reveal>
+            <span class="step-number mono">01</span>
+            <h3>Connect Instagram Business</h3>
+            <p>
+              Authorize your Creator or Business account using official Meta OAuth permissions in
+              two clicks.
+            </p>
+          </article>
+
+          <article class="card step-card" data-reveal>
+            <span class="step-number mono">02</span>
+            <h3>Pick Your Trigger &amp; Reply</h3>
+            <p>
+              Choose a Reel, Post, or Story trigger keyword and craft a high-converting DM card
+              with tracked buttons.
+            </p>
+          </article>
+
+          <article class="card step-card" data-reveal>
+            <span class="step-number mono">03</span>
+            <h3>Publish &amp; Watch Leads Flow</h3>
+            <p>
+              Turn on the workflow and monitor delivery rates, clicks, and warm replies from one
+              unified dashboard.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="pricing">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="eyebrow">Transparent Plans</span>
+          <h2 class="section-title">
+            Start Free, Scale When <span class="text-gradient">Your Reels Take Off</span>
+          </h2>
+          <p class="section-subtitle">
+            Every plan includes official API safety, customizable DM templates, and real-time
+            delivery logs.
+          </p>
+
+          <div class="billing-toggle" role="group" aria-label="Billing interval">
+            <button
+              class="billing-btn is-active"
+              type="button"
+              data-billing="monthly"
+              aria-pressed="true"
+            >
+              Monthly
+            </button>
+            <button
+              class="billing-btn"
+              type="button"
+              data-billing="annual"
+              aria-pressed="false"
+            >
+              Annual <span class="save-pill">Save 20%</span>
+            </button>
+          </div>
+        </header>
+
+        <div class="pricing-grid">
+          <article class="card pricing-card" data-reveal>
+            <h3>Starter</h3>
+            <p class="plan-desc">For creators launching their first automated funnel.</p>
+            <div class="plan-price">
+              <strong data-price-monthly="0" data-price-annual="0">$0</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>&#10003; Up to 1,000 automated DMs / mo</li>
+              <li>&#10003; 3 active Comment-to-DM flows</li>
+              <li>&#10003; Basic click tracking</li>
+            </ul>
+            <button class="btn btn-secondary" type="button" data-open-modal data-plan="Starter">
+              Get Started Free
+            </button>
+          </article>
+
+          <article class="card pricing-card is-featured" data-reveal>
+            <span class="popular-badge">Most Popular</span>
+            <h3>Creator Pro</h3>
+            <p class="plan-desc">For growing creators turning views into daily sales.</p>
+            <div class="plan-price">
+              <strong data-price-monthly="29" data-price-annual="23">$29</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>&#10003; Unlimited automated DMs</li>
+              <li>&#10003; Story reply &amp; Reel scheduling</li>
+              <li>&#10003; AI intent fallback &amp; UTM analytics</li>
+              <li>&#10003; Priority rate-limit queue</li>
+            </ul>
+            <button class="btn btn-primary" type="button" data-open-modal data-plan="Creator Pro">
+              Start 14-Day Pro Trial
+            </button>
+          </article>
+
+          <article class="card pricing-card" data-reveal>
+            <h3>Agency</h3>
+            <p class="plan-desc">For teams managing multiple brand &amp; client accounts.</p>
+            <div class="plan-price">
+              <strong data-price-monthly="79" data-price-annual="63">$79</strong>
+              <span>/ month</span>
+            </div>
+            <ul class="plan-features">
+              <li>&#10003; Up to 15 Instagram workspaces</li>
+              <li>&#10003; Shared template library</li>
+              <li>&#10003; Webhook &amp; CRM exports</li>
+            </ul>
+            <button class="btn btn-secondary" type="button" data-open-modal data-plan="Agency">
+              Book Agency Demo
+            </button>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="faq">
+      <div class="container">
+        <header class="section-header" data-reveal>
+          <span class="eyebrow">Questions</span>
+          <h2 class="section-title">
+            Frequently Asked <span class="text-gradient">Questions</span>
+          </h2>
+        </header>
+
+        <div class="faq-list" data-reveal>
+          <article class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Is INSTA_AUTOMATION safe for my Instagram account?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>
+                Yes. Workflows run through official OAuth permissions and enforce built-in pacing
+                guardrails so you never exceed Instagram's messaging rate limits.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Do I need a Business or Creator Instagram account?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>
+                Yes, Instagram's messaging API requires a free Professional (Creator or Business)
+                account. Switching in the Instagram app takes under 30 seconds.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Can I customize different keywords for each Reel?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>
+                Absolutely. You can bind unique trigger keywords, public comment replies, and DM
+                link cards to individual Reels or apply global keywords across every post.
+              </p>
+            </div>
+          </article>
+
+          <article class="faq-item">
+            <button class="faq-trigger" type="button" aria-expanded="false">
+              <span>Can I pause or edit a running workflow anytime?</span>
+              <span class="faq-icon" aria-hidden="true">+</span>
+            </button>
+            <div class="faq-panel" hidden>
+              <p>
+                Yes, every flow has an instant pause toggle and live copy editing without losing
+                your existing trigger analytics.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section cta-section">
+      <div class="container">
+        <div class="cta-banner card" data-reveal>
+          <div>
+            <span class="eyebrow">Ready to Automate</span>
+            <h2 class="cta-title">Stop Losing Leads in Your Comments</h2>
+            <p class="section-subtitle">
+              Launch your first Comment-to-DM automation today and turn viral Reels into
+              predictable revenue.
+            </p>
+          </div>
+          <div class="cta-actions">
+            <button class="btn btn-primary btn-lg" type="button" data-open-modal>
+              Create Free Account
+            </button>
+            <a class="btn btn-secondary btn-lg" href="#simulator">Replay Demo</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a class="brand" href="#top">
+          <img src="assets/favicon.svg" alt="" width="30" height="30" />
+          <span>INSTA_<span class="text-gradient">AUTOMATION</span></span>
+        </a>
+        <p>
+          Safe, intelligent Instagram DM &amp; engagement workflows built for modern creators and
+          growth teams.
+        </p>
+      </div>
+
+      <div class="footer-links">
+        <h3>Product</h3>
+        <a href="#features">Features</a>
+        <a href="#simulator">Live Simulator</a>
+        <a href="#how-it-works">How It Works</a>
+        <a href="#pricing">Pricing</a>
+      </div>
+
+      <div class="footer-links">
+        <h3>Resources</h3>
+        <a href="#faq">FAQ</a>
+        <a href="https://github.com/KYaswanthReddy/INSTA_AUTOMATION" target="_blank" rel="noreferrer">
+          GitHub Repository
+        </a>
+        <a href="LICENSE">MIT License</a>
+      </div>
+    </div>
+
+    <div class="container footer-bottom">
+      <span>&copy; 2026 INSTA_AUTOMATION &bull; Built by K Yaswanth Reddy</span>
+      <span class="mono">v1.0.0</span>
+    </div>
+  </footer>
+
+  <div
+    class="modal-backdrop"
+    id="early-access-modal"
+    role="dialog"
+    aria-modal="true"
+    aria-labelledby="modal-title"
+    aria-hidden="true"
+  >
+    <div class="modal-panel">
+      <button class="btn-icon modal-close" id="modal-close" type="button" aria-label="Close modal">
+        &times;
+      </button>
+      <span class="eyebrow">Instant Access</span>
+      <h2 class="modal-title" id="modal-title">Start Automating Instagram</h2>
+      <p class="modal-subtitle">
+        Reserve your workspace and receive your onboarding setup link immediately.
+      </p>
+
+      <form class="modal-form" id="waitlist-form" novalidate>
+        <div class="field-group">
+          <label for="waitlist-handle">Instagram Handle</label>
+          <input id="waitlist-handle" name="handle" type="text" placeholder="@yourhandle" required />
+        </div>
+        <div class="field-group">
+          <label for="waitlist-email">Work or Creator Email</label>
+          <input id="waitlist-email" name="email" type="email" placeholder="you@domain.com" required />
+        </div>
+        <div class="field-group">
+          <label for="waitlist-plan">Selected Plan</label>
+          <select id="waitlist-plan" name="plan">
+            <option value="Starter">Starter ($0/mo)</option>
+            <option value="Creator Pro" selected>Creator Pro ($29/mo)</option>
+            <option value="Agency">Agency ($79/mo)</option>
+          </select>
+        </div>
+        <p class="form-error" id="waitlist-error" role="alert" hidden></p>
+        <button class="btn btn-primary btn-lg" type="submit">Request Workspace Link</button>
+      </form>
+    </div>
+  </div>
+
+  <div class="toast" id="app-toast" role="status" aria-live="polite">
+    <span aria-hidden="true">&#10003;</span>
+    <span id="toast-message">Workspace invite queued!</span>
+  </div>
+
+  <script type="module" src="scripts/main.js"></script>
+</body>
+</html>
