@@ -4,7 +4,8 @@ A sleek, interactive homepage for **INSTA_AUTOMATION** — an Instagram workflow
 
 ## Highlights
 
-- **Interactive Comment-to-DM Simulator**: Test keyword triggers (`GUIDE`, `TEMPLATE`, `DISCOUNT`, or custom keywords), customize DM replies, and preview instant delivery in a simulated Instagram Reel + DM drawer.
+- **Interactive Comment-to-DM Simulator**: Test keyword triggers (`GUIDE`, `TEMPLATE`, `DISCOUNT`, or custom keywords), customize DM replies, preview instant delivery in a simulated Instagram Reel + DM drawer, and reset back to defaults in one click.
+- **Accessibility & Keyboard Support**: Visible skip-to-content link, active section tracking on scroll, Escape-to-close modal with focus restoration, and `prefers-reduced-motion` support.
 - **Dark & Light Theme Toggle**: Persistent theme preference stored in `localStorage`.
 - **Responsive Navigation & Mobile Drawer**: Sticky frosted header with keyboard-accessible mobile drawer.
 - **Pricing Toggle & Accessible FAQ**: Switch between Monthly and Annual billing and inspect common setup questions.
