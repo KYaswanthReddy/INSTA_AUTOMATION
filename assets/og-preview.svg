@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630" fill="none">
+  <defs>
+    <linearGradient id="bgGrad" x1="0" y1="0" x2="1200" y2="630" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#07090f" />
+      <stop offset="100%" stop-color="#111624" />
+    </linearGradient>
+    <linearGradient id="accentGrad" x1="120" y1="500" x2="960" y2="120" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#f59e0b" />
+      <stop offset="50%" stop-color="#ec4899" />
+      <stop offset="100%" stop-color="#8b5cf6" />
+    </linearGradient>
+  </defs>
+  <rect width="1200" height="630" fill="url(#bgGrad)" />
+  <circle cx="980" cy="140" r="240" fill="#ec4899" fill-opacity="0.14" />
+  <circle cx="220" cy="520" r="220" fill="#8b5cf6" fill-opacity="0.14" />
+  <rect x="96" y="96" width="80" height="80" rx="22" fill="url(#accentGrad)" />
+  <path d="M138 112l-18 24h14l-4 18 18-24h-14l4-18z" fill="#ffffff" />
+  <text x="96" y="275" fill="#f8fafc" font-family="sans-serif" font-size="64" font-weight="800">
+    INSTA_AUTOMATION
+  </text>
+  <text x="96" y="345" fill="#94a3b8" font-family="sans-serif" font-size="30" font-weight="500">
+    Comment-to-DM Funnels, Smart Reel Scheduling &amp; Safe Growth
+  </text>
+  <rect x="96" y="420" width="320" height="60" rx="30" fill="url(#accentGrad)" />
+  <text x="148" y="459" fill="#ffffff" font-family="sans-serif" font-size="24" font-weight="700">
+    Launch Your First Flow
+  </text>
+</svg>
