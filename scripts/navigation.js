@@ -35,4 +35,26 @@ export function initNavigation() {
       setDrawerOpen(false);
     }
   });
+
+  const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
+  if (!navLinks.length || !("IntersectionObserver" in window)) return;
+
+  const sectionObserver = new IntersectionObserver(
+    (entries) => {
+      entries.forEach((entry) => {
+        if (!entry.isIntersecting) return;
+        const id = entry.target.getAttribute("id");
+        navLinks.forEach((link) => {
+          link.classList.toggle("is-active", link.getAttribute("href") === `#${id}`);
+        });
+      });
+    },
+    { rootMargin: "-40% 0px -50% 0px" }
+  );
+
+  navLinks.forEach((link) => {
+    const targetId = link.getAttribute("href")?.slice(1);
+    const section = targetId ? document.getElementById(targetId) : null;
+    if (section) sectionObserver.observe(section);
+  });
 }
