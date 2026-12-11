@@ -29,7 +29,10 @@ export function initWaitlistModal() {
 
   if (!modal || !form || !handleInput || !emailInput || !planSelect || !errorEl) return;
 
-  const openModal = (selectedPlan) => {
+  let lastTrigger = null;
+
+  const openModal = (selectedPlan, triggerEl = null) => {
+    lastTrigger = triggerEl;
     if (selectedPlan) {
       planSelect.value = selectedPlan;
     }
@@ -40,11 +43,15 @@ export function initWaitlistModal() {
 
   const closeModal = () => {
     modal.setAttribute("aria-hidden", "true");
+    if (lastTrigger && typeof lastTrigger.focus === "function") {
+      lastTrigger.focus();
+    }
+    lastTrigger = null;
   };
 
   document.querySelectorAll("[data-open-modal]").forEach((trigger) => {
     trigger.addEventListener("click", () => {
-      openModal(trigger.getAttribute("data-plan"));
+      openModal(trigger.getAttribute("data-plan"), trigger);
     });
   });
 
