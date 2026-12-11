@@ -60,6 +60,7 @@ export function initSimulator() {
   const dmMessages = document.getElementById("sim-dm-messages");
   const dmBadge = document.getElementById("sim-dm-badge");
   const logEl = document.getElementById("sim-log");
+  const resetBtn = document.getElementById("sim-reset");
   const chips = document.querySelectorAll(".preset-chips .chip");
 
   if (!form || !keywordInput || !dmInput || !commentInput || !commentsFeed || !dmMessages || !dmBadge || !logEl) {
@@ -67,6 +68,30 @@ export function initSimulator() {
   }
 
   let runCount = 0;
+
+  if (resetBtn) {
+    resetBtn.addEventListener("click", () => {
+      runCount = 0;
+      chips.forEach((btn, idx) => btn.classList.toggle("is-selected", idx === 0));
+      keywordInput.value = "GUIDE";
+      commentInput.value = PRESET_TEMPLATES.GUIDE.comment;
+      dmInput.value = PRESET_TEMPLATES.GUIDE.dm;
+
+      commentsFeed.textContent = "";
+      appendComment(commentsFeed, "@maya.creates", 'Drop "GUIDE" below and I\'ll DM you the setup!');
+
+      dmMessages.textContent = "";
+      const placeholder = document.createElement("p");
+      placeholder.className = "dm-placeholder";
+      placeholder.textContent =
+        "Submit a test comment containing the trigger keyword to preview the instant DM.";
+      dmMessages.appendChild(placeholder);
+
+      dmBadge.textContent = "Idle";
+      dmBadge.classList.remove("is-sent");
+      setLog(logEl, ['[ready] Listening for keyword "GUIDE" on Reel #104...']);
+    });
+  }
 
   chips.forEach((chip) => {
     chip.addEventListener("click", () => {
