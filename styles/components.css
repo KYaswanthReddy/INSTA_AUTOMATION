@@ -107,6 +107,10 @@
   box-shadow: var(--shadow-lg);
 }
 
+.card:focus-within {
+  border-color: var(--border-accent);
+}
+
 /* Modal & Toast */
 .modal-backdrop {
   position: fixed;
