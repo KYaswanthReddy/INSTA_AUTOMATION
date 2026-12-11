@@ -68,6 +68,23 @@ ol {
   border: 0;
 }
 
+.skip-link:focus {
+  position: fixed;
+  top: 0.75rem;
+  left: 0.75rem;
+  z-index: 1200;
+  width: auto;
+  height: auto;
+  margin: 0;
+  padding: 0.65rem 1.1rem;
+  overflow: visible;
+  clip: auto;
+  border-radius: var(--radius-pill);
+  background: var(--gradient-brand);
+  color: #ffffff;
+  font-weight: 700;
+}
+
 .container {
   width: min(100% - 2.5rem, var(--container-max));
   margin-inline: auto;
