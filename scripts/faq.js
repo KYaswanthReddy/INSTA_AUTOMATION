@@ -27,6 +27,14 @@ export function initPricingAndFaq() {
   faqTriggers.forEach((trigger) => {
     trigger.addEventListener("click", () => {
       const expanded = trigger.getAttribute("aria-expanded") === "true";
+      faqTriggers.forEach((other) => {
+        if (other === trigger) return;
+        other.setAttribute("aria-expanded", "false");
+        if (other.nextElementSibling) {
+          other.nextElementSibling.hidden = true;
+        }
+      });
+
       const panel = trigger.nextElementSibling;
       trigger.setAttribute("aria-expanded", String(!expanded));
       if (panel) {
