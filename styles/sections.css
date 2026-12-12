@@ -941,3 +941,14 @@
   justify-content: space-between;
   gap: 0.75rem;
 }
+
+.sim-log-row .sim-log {
+  flex: 1;
+}
+
+@media (max-width: 640px) {
+  .sim-log-row {
+    flex-direction: column;
+    align-items: stretch;
+  }
+}
