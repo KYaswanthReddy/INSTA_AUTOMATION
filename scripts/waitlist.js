@@ -71,6 +71,14 @@ export function initWaitlistModal() {
     }
   });
 
+  [handleInput, emailInput].forEach((input) => {
+    input.addEventListener("input", () => {
+      if (!errorEl.hidden) {
+        errorEl.hidden = true;
+      }
+    });
+  });
+
   form.addEventListener("submit", (event) => {
     event.preventDefault();
     const handle = handleInput.value.trim();
