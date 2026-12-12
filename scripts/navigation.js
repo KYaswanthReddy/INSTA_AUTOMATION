@@ -36,6 +36,13 @@ export function initNavigation() {
     }
   });
 
+  document.addEventListener("click", (event) => {
+    if (drawer.hidden) return;
+    if (header && !header.contains(event.target)) {
+      setDrawerOpen(false);
+    }
+  });
+
   const navLinks = Array.from(document.querySelectorAll('.nav-links a[href^="#"]'));
   if (!navLinks.length || !("IntersectionObserver" in window)) return;
 
