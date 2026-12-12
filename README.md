@@ -46,3 +46,8 @@ python3 -m http.server 8080
 ```
 
 Then open `http://localhost:8080` in your browser.
+
+## Verification
+
+- Validate JavaScript modules: `for f in scripts/*.js; do node --check "$f"; done`
+- Supports modern Chromium, Firefox, and Safari with `prefers-reduced-motion` respected.
