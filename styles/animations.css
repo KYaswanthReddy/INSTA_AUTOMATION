@@ -24,6 +24,15 @@
   animation: pulseStatus 2.2s infinite;
 }
 
+.faq-item {
+  transition: border-color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+}
+
+.faq-item:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
+}
+
 @media (prefers-reduced-motion: reduce) {
   html {
     scroll-behavior: auto;
