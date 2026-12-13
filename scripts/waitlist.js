@@ -97,9 +97,10 @@ export function initWaitlistModal() {
       return;
     }
 
+    const normalizedHandle = handle.startsWith("@") ? handle : `@${handle}`;
     errorEl.hidden = true;
     form.reset();
     closeModal();
-    showToast(`Invite queued for ${handle} (${plan})!`);
+    showToast(`Invite queued for ${normalizedHandle} (${plan})!`);
   });
 }
