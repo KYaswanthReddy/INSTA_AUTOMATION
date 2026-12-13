@@ -34,7 +34,7 @@ export function initMetricsCounters() {
     const step = (now) => {
       const progress = Math.min((now - start) / duration, 1);
       const eased = 1 - Math.pow(1 - progress, 3);
-      const current = Math.round(target * eased);
+      const current = progress === 1 ? target : Math.round(target * eased);
       el.textContent = `${formatMetric(current)}${suffix}`;
       if (progress < 1) {
         requestAnimationFrame(step);
