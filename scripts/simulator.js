@@ -68,9 +68,14 @@ export function initSimulator() {
   }
 
   let runCount = 0;
+  let dispatchTimerId = null;
 
   if (resetBtn) {
     resetBtn.addEventListener("click", () => {
+      if (dispatchTimerId) {
+        window.clearTimeout(dispatchTimerId);
+        dispatchTimerId = null;
+      }
       runCount = 0;
       chips.forEach((btn, idx) => btn.classList.toggle("is-selected", idx === 0));
       keywordInput.value = "GUIDE";
@@ -142,7 +147,12 @@ export function initSimulator() {
       "[queue] Applying 450ms rate-limit pacing...",
     ]);
 
-    window.setTimeout(() => {
+    if (dispatchTimerId) {
+      window.clearTimeout(dispatchTimerId);
+    }
+
+    dispatchTimerId = window.setTimeout(() => {
+      dispatchTimerId = null;
       dmMessages.textContent = "";
       const bubble = document.createElement("div");
       bubble.className = "dm-bubble";
