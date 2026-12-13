@@ -4,6 +4,7 @@
 export function initPricingAndFaq() {
   const billingBtns = document.querySelectorAll(".billing-btn");
   const priceValues = document.querySelectorAll("[data-price-monthly]");
+  const billingNote = document.getElementById("billing-note");
 
   billingBtns.forEach((btn) => {
     btn.addEventListener("click", () => {
@@ -20,6 +21,13 @@ export function initPricingAndFaq() {
         const chosen = mode === "annual" ? annual : monthly;
         el.textContent = `$${chosen}`;
       });
+
+      if (billingNote) {
+        billingNote.textContent =
+          mode === "annual"
+            ? "Billed annually \u2022 20% discount applied"
+            : "Billed monthly \u2022 Cancel anytime";
+      }
     });
   });
 
