@@ -8,7 +8,7 @@ A sleek, interactive homepage for **INSTA_AUTOMATION** — an Instagram workflow
 - **Accessibility & Keyboard Support**: Visible skip-to-content link, active section tracking on scroll, Escape-to-close modal with focus restoration, and `prefers-reduced-motion` support.
 - **Dark & Light Theme Toggle**: Persistent theme preference stored in `localStorage`.
 - **Responsive Navigation & Mobile Drawer**: Sticky frosted header with keyboard-accessible mobile drawer.
-- **Pricing Toggle & Accessible FAQ**: Switch between Monthly and Annual billing and inspect common setup questions.
+- **Pricing Toggle & Accessible FAQ**: Switch between Monthly and Annual billing with dynamic cadence notes and inspect single-open FAQ answers.
 - **Early-Access Workspace Modal**: Client-side validation with toast notifications.
 
 ## Project Structure
