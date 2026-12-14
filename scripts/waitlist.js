@@ -29,7 +29,10 @@ export function initWaitlistModal() {
 
   if (!modal || !form || !handleInput || !emailInput || !planSelect || !errorEl) return;
 
-  const openModal = (selectedPlan) => {
+  let lastTrigger = null;
+
+  const openModal = (selectedPlan, triggerEl = null) => {
+    lastTrigger = triggerEl;
     if (selectedPlan) {
       planSelect.value = selectedPlan;
     }
@@ -40,11 +43,15 @@ export function initWaitlistModal() {
 
   const closeModal = () => {
     modal.setAttribute("aria-hidden", "true");
+    if (lastTrigger && typeof lastTrigger.focus === "function") {
+      lastTrigger.focus();
+    }
+    lastTrigger = null;
   };
 
   document.querySelectorAll("[data-open-modal]").forEach((trigger) => {
     trigger.addEventListener("click", () => {
-      openModal(trigger.getAttribute("data-plan"));
+      openModal(trigger.getAttribute("data-plan"), trigger);
     });
   });
 
@@ -62,6 +69,14 @@ export function initWaitlistModal() {
     if (event.key === "Escape" && modal.getAttribute("aria-hidden") === "false") {
       closeModal();
     }
+  });
+
+  [handleInput, emailInput].forEach((input) => {
+    input.addEventListener("input", () => {
+      if (!errorEl.hidden) {
+        errorEl.hidden = true;
+      }
+    });
   });
 
   form.addEventListener("submit", (event) => {
@@ -82,9 +97,10 @@ export function initWaitlistModal() {
       return;
     }
 
+    const normalizedHandle = handle.startsWith("@") ? handle : `@${handle}`;
     errorEl.hidden = true;
     form.reset();
     closeModal();
-    showToast(`Invite queued for ${handle} (${plan})!`);
+    showToast(`Invite queued for ${normalizedHandle} (${plan})!`);
   });
 }

@@ -14,6 +14,13 @@
     content="Turn every comment, story reply, and Reel view into an automated conversation that converts."
   />
   <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-preview.svg" />
+  <meta name="twitter:card" content="summary_large_image" />
+  <meta name="twitter:title" content="INSTA_AUTOMATION — Smart Instagram Growth & DM Workflows" />
+  <meta
+    name="twitter:description"
+    content="Turn every comment, story reply, and Reel view into an automated conversation that converts."
+  />
   <title>INSTA_AUTOMATION — Instagram Workflow &amp; DM Automation</title>
   <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
   <link rel="preconnect" href="https://fonts.googleapis.com" />
@@ -29,7 +36,7 @@
   <link rel="stylesheet" href="styles/animations.css" />
 </head>
 <body>
-  <a class="sr-only" href="#main-content">Skip to main content</a>
+  <a class="sr-only skip-link" href="#main-content">Skip to main content</a>
 
   <header class="site-header" id="site-header">
     <div class="container nav-inner">
@@ -203,6 +210,7 @@
               Automatically message anyone who comments your chosen keyword on Reels, carousel
               posts, or Instagram Lives with instant links and follow-ups.
             </p>
+            <span class="feature-tag mono">Reels &bull; Posts &bull; Live</span>
           </article>
 
           <article class="card feature-card" data-reveal>
@@ -212,6 +220,7 @@
               Thank followers who tag your handle in Stories, deliver VIP coupon codes, and route
               questions straight into personalized DM sequences.
             </p>
+            <span class="feature-tag mono">24/7 Story Hook</span>
           </article>
 
           <article class="card feature-card" data-reveal>
@@ -221,6 +230,7 @@
               Randomized human-like pacing, queue throttling, and official Meta Graph compliance
               protect your account reputation at scale.
             </p>
+            <span class="feature-tag mono">Meta OAuth Safe</span>
           </article>
 
           <article class="card feature-card" data-reveal>
@@ -230,6 +240,7 @@
               Auto-publish Reels when your audience is most active and attach pre-configured DM
               triggers before the post goes live.
             </p>
+            <span class="feature-tag mono">Auto-Attach Flows</span>
           </article>
 
           <article class="card feature-card" data-reveal>
@@ -239,6 +250,7 @@
               Track trigger volume, DM open rates, button taps, and attributed link clicks per
               Reel in real time.
             </p>
+            <span class="feature-tag mono">UTM &amp; Funnel Metrics</span>
           </article>
 
           <article class="card feature-card" data-reveal>
@@ -248,6 +260,7 @@
               When a follower asks something unexpected, smart intent matching keeps the
               conversation natural and routes warm leads to your inbox.
             </p>
+            <span class="feature-tag mono">Context Routing</span>
           </article>
         </div>
       </div>
@@ -303,8 +316,11 @@
               </div>
             </div>
 
-            <div class="sim-log mono" id="sim-log" aria-live="polite">
-              <span>[ready] Listening for keyword "GUIDE" on Reel #104...</span>
+            <div class="sim-log-row">
+              <div class="sim-log mono" id="sim-log" aria-live="polite">
+                <span>[ready] Listening for keyword "GUIDE" on Reel #104...</span>
+              </div>
+              <button class="btn btn-secondary" id="sim-reset" type="button">Reset</button>
             </div>
           </form>
 
@@ -416,6 +432,7 @@
               Annual <span class="save-pill">Save 20%</span>
             </button>
           </div>
+          <p class="billing-note" id="billing-note">Billed monthly &bull; Cancel anytime</p>
         </header>
 
         <div class="pricing-grid">
@@ -595,7 +612,7 @@
 
     <div class="container footer-bottom">
       <span>&copy; 2026 INSTA_AUTOMATION &bull; Built by K Yaswanth Reddy</span>
-      <span class="mono">v1.0.0</span>
+      <a class="back-to-top mono" href="#top">Back to top &uarr;</a>
     </div>
   </footer>
 
@@ -620,11 +637,11 @@
       <form class="modal-form" id="waitlist-form" novalidate>
         <div class="field-group">
           <label for="waitlist-handle">Instagram Handle</label>
-          <input id="waitlist-handle" name="handle" type="text" placeholder="@yourhandle" required />
+          <input id="waitlist-handle" name="handle" type="text" autocomplete="username" placeholder="@yourhandle" required />
         </div>
         <div class="field-group">
           <label for="waitlist-email">Work or Creator Email</label>
-          <input id="waitlist-email" name="email" type="email" placeholder="you@domain.com" required />
+          <input id="waitlist-email" name="email" type="email" autocomplete="email" placeholder="you@domain.com" required />
         </div>
         <div class="field-group">
           <label for="waitlist-plan">Selected Plan</label>

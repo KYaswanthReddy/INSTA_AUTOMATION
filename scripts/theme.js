@@ -10,6 +10,19 @@ function applyTheme(theme) {
   if (iconEl) {
     iconEl.textContent = theme === "dark" ? "\u2600" : "\u263E";
   }
+
+  const toggleBtn = document.getElementById("theme-toggle");
+  if (toggleBtn) {
+    toggleBtn.setAttribute(
+      "aria-label",
+      theme === "dark" ? "Switch to light theme" : "Switch to dark theme"
+    );
+  }
+
+  const themeMeta = document.querySelector('meta[name="theme-color"]');
+  if (themeMeta) {
+    themeMeta.setAttribute("content", theme === "dark" ? "#07090f" : "#f8fafc");
+  }
 }
 
 /**

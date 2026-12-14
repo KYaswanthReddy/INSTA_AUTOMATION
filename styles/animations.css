@@ -10,6 +10,18 @@
   transform: translateY(0);
 }
 
+.features-grid .card:nth-child(2),
+.pricing-grid .card:nth-child(2),
+.steps-grid .card:nth-child(2) {
+  transition-delay: 0.06s;
+}
+
+.features-grid .card:nth-child(3),
+.pricing-grid .card:nth-child(3),
+.steps-grid .card:nth-child(3) {
+  transition-delay: 0.12s;
+}
+
 @keyframes pulseStatus {
   0%,
   100% {
@@ -22,6 +34,15 @@
 
 .eyebrow-dot {
   animation: pulseStatus 2.2s infinite;
+}
+
+.faq-item {
+  transition: border-color 0.2s var(--ease-out), transform 0.2s var(--ease-out);
+}
+
+.faq-item:hover {
+  border-color: var(--border-strong);
+  transform: translateY(-2px);
 }
 
 @media (prefers-reduced-motion: reduce) {
