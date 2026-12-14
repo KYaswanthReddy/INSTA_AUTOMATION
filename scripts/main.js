@@ -29,7 +29,14 @@ function initScrollReveal() {
     { threshold: 0.12 }
   );
 
-  revealNodes.forEach((node) => observer.observe(node));
+  revealNodes.forEach((node) => {
+    const rect = node.getBoundingClientRect();
+    if (rect.top < window.innerHeight * 0.92) {
+      node.classList.add("is-revealed");
+    } else {
+      observer.observe(node);
+    }
+  });
 }
 
 document.addEventListener("DOMContentLoaded", () => {
